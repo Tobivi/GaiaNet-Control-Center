@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+requests
+pydantic
+huggingface-hub
+datasets
+sentence-transformers
+faiss-cpu
+python-multipart
+PyMuPDF
